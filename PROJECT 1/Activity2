@@ -1,0 +1,17 @@
+username = "Happ191"
+password = "HaPPiness@191"
+attemps = 3
+
+while attemps > 0:
+    user = input("enter username: ")
+    pwd = input("enter your password: ")
+
+    if user == username and pwd == password:
+       print("login successful Welcome.")
+       break
+    else:
+        attemps=-1
+        print(f"incorrect.you have {attemps} attempts left.")
+
+    if attempts == 0:
+        print("account locked. too many attemps")
